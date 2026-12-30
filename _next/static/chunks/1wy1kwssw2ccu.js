@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,61151,a=>{"use strict";var b=a.i(93453);a.i(44874),a.S([b,"createEventModelingServices,n"],61151)}]);
