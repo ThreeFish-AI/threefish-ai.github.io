@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/1ztwdlx6-wop8.css","style"]
+:HL["/_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/logo.png","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"entrySlug","t":"c","k":"research/agent-harness/179-harness-to-harness2","s":["graph"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"pubSlug","t":"d","k":"maxwell","s":[]},"h":96,"c":"$Q2"}]]
+0:{"b":"wiki-06c1e80529fe9b1c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
